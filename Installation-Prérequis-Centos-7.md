@@ -12,7 +12,7 @@ uname -r
 Mis à jour de l'utilitaire `yum`.
 
 ```sh
-sudo yum update
+sudo yum update yum
 ```
 
 ## Git
