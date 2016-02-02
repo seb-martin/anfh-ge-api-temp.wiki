@@ -9,14 +9,23 @@ uname -r
 
 ## Yum
 
+Mis à jour de l'utilitaire `yum`.
+
 ```sh
 sudo yum update
 ```
 
 ## Git
 
+Installer `git`.
+
 ```sh
 sudo yum install git
+```
+
+Vérifier l'installation.
+
+```sh
 git --version
 ```
 
