@@ -1,5 +1,3 @@
-# Installation CentOS 7
-
 ## Prérequis
 
 Docker nécessite une installation 64 bits quel que soit votre version CentOS.
