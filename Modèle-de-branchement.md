@@ -9,9 +9,9 @@ Le référentiel Git `origin` (ie [seb-martin/anfh-ge-api-temp](https://github.c
 
 Localement, les développeurs crée des branches à partir de l'une des branches de `origin`. Les branches créées localement par les développeurs peuvent être de trois types :
 
-- *Feature Branch* : Branche pour ajouter au projet une nouvelle fonctionnalité
-- *Release Branch* : Branche de préparation d'une nouvelle release (ie version)
-- *Hotfix Branch* : Branche corrective d'une release en production
+- *Feature Branch* : Branche pour ajouter au projet une nouvelle fonctionnalité, une amélioration, ...
+- *Release Branch* : Branche `release-*` de préparation d'une nouvelle version
+- *Hotfix Branch* : Branche `hotfix-*` corrective d'une version en production
 
 ## Clone
 
@@ -26,15 +26,17 @@ La branche par défaut est `develop`.
 
 ## Feature Branch
 
-Les développeurs sont invités **à ne pas travailler directement sur la branche `develop`** mais sur une *feature branch*.
+Les développeurs sont invités **à ne pas travailler directement sur la branche `develop`** mais sur une branche spécifique.
 
-Créer une feature branch
+### Créer une branche spécifique
 
 ```sh
 git checkout -b maFonctionalite develop
 ```
 
-Une fois le développement de la fonctionnalité terminée, la *feature branch* doit être incorporée à la branche `develop`, puis supprimée, avant d'être "poussée" sur `origin/develop`.
+### Incorporer la branche spécifique
+
+Une fois le développement de la fonctionnalité terminée, la branche spécifique doit être incorporée à la branche `develop`, puis supprimée. La branche locale `develop` doit ensuite être "poussée" sur `origin/develop`.
 
 ```sh
 git checkout develop
@@ -45,13 +47,15 @@ git push origin develop
 
 ## Release Branch
 
-Une *Release Branch* est une branche intermédiaire entre la branche `develop` et la branche `master`.
+Une branche `release-*` est une branche intermédiaire entre la branche `develop` et la branche `master`.
 
-Créer une release branch
+### Créer une branche `release-*`
 
 ```sh
 git checkout -b release-1.2 develop
 ```
+
+### Augmenter le numéro de version
 
 Chacune des commandes suivantes permettent de *bumper* le numéro de version dans les fichiers du projet et *commiter* les changements dans le référentiel Git local.
 
@@ -62,7 +66,7 @@ Chacune des commandes suivantes permettent de *bumper* le numéro de version dan
 ./gulp bump-version --version 1.2
 ```
 
-Incorporer la branche `release-*` à la branche `master`.
+### Incorporer la branche `release-*` à la branche `master`.
 
 Les commandes suivantes permettent d'incorporer la branche `release-*` à la branche `master`, d'étiqueter la version et de *pousser* les modifications sur `origin/master`.
 
@@ -73,7 +77,7 @@ gulp tag
 git push --follow-tags
 ```
 
-Incorporer la branche `release-*` à la branche `develop`.
+### Incorporer la branche `release-*` à la branche `develop`.
 
 Les commandes suivantes permettent d'incorporer la branche `release-*` à la branche `develop` et de *pousser* les modifications sur `origin/develop`.
 
@@ -83,8 +87,47 @@ git merge --no-ff release-1.2
 git push
 ```
 
-Supprimer la branche locale `release-*`.
+### Supprimer la branche locale `release-*`.
 
 ```sh
 git branch -d release-1.2
 ```
+
+## Hotfix branch
+
+Une branche `hotfix-*` permet de corriger un bug découvert en production.
+
+### Créer une branche `hotfix-*`
+
+```sh
+git checkout -b hotfix-1.2.1 master
+# Fixer le bug, *commiter* les modifications
+gulp bump-patch
+```
+
+### Incrémenter le numéro de version `pacth`
+
+```sh
+gulp bump-patch
+```
+
+### Incorporer la branche `hotfix-*` à la branche `master`
+
+```sh
+git checkout master
+git merge --no-ff hotfix-1.2.1
+gulp tag
+git push --follow-tags
+```
+
+### Incorporer la branche `hotfix-*` à la branche `develop`
+
+```sh
+git checkout develop
+git merge --no-ff hotfix-1.2.1
+gir push
+```
+
+### Supprimer la branche `hotfix-*`
+
+git branch -d hotfix-1.2.1
