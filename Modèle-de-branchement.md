@@ -1,3 +1,7 @@
+Le modèle de branchement utilisé sur le projet est fortement inspiré du modèle proposé par V. Driessen dans son article [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/).
+
+L'incrémentation des numéros de version suit les règles de la gestion sémantique de version. Lisez [semver.org](http://semver.org/lang/fr/).
+
 ## Branches de `origin`
 
 Le référentiel Git `origin` (ie [seb-martin/anfh-ge-api-temp](https://github.com/seb-martin/anfh-ge-api-temp)) comporte deux branches :
@@ -102,10 +106,9 @@ Une branche `hotfix-*` permet de corriger un bug découvert en production.
 ```sh
 git checkout -b hotfix-1.2.1 master
 # Fixer le bug, *commiter* les modifications
-gulp bump-patch
 ```
 
-### Incrémenter le numéro de version `pacth`
+### Incrémenter le numéro de version `patch`
 
 ```sh
 gulp bump-patch
