@@ -64,10 +64,10 @@ git checkout -b release-1.2 develop
 Chacune des commandes suivantes permettent de *bumper* le numéro de version dans les fichiers du projet et *commiter* les changements dans le référentiel Git local.
 
 ```sh
-./gulp bump-patch
-./gulp bump-minor
-./gulp bump-major
-./gulp bump-version --version 1.2
+gulp bump-patch
+gulp bump-minor
+gulp bump-major
+gulp bump-version --version 1.2
 ```
 
 ### Incorporer la branche `release-*` à la branche `master`.
