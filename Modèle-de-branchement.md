@@ -128,7 +128,7 @@ git push --follow-tags
 ```sh
 git checkout develop
 git merge --no-ff hotfix-1.2.1
-gir push
+git push
 ```
 
 ### Supprimer la branche `hotfix-*`
