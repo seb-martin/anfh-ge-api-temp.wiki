@@ -1,9 +1,9 @@
-> # Bienvenue sur le wiki de l'application de saisie du PAR
+> # Bienvenue sur le wiki de l'application de saisie des plans d'actions régionaux (PAR)
 
 ## Utilisation
 
+- [Présentation](https://docs.google.com/presentation/d/18xqyZhL_Mxsf8J81SdVtEn01JgwYRo1ppIJ1dRDphEU/pub?start=false&loop=false&delayms=3000)
 - [Conseils de saisie](Conseils-de-saisie)
-
 ## Production
 
 - [Installation des prérequis sur CentOS 7](Installation-Prérequis-Centos-7)
