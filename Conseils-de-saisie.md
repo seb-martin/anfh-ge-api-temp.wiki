@@ -30,9 +30,10 @@ Exemple
 >   - et tout le reste ;
 > - originaux et constructifs.
 
-**Pour les supports web**, il est admis, afin de ne pas surcharger l’affichage, de présenter les listes de la manière suivante :
+**Pour les supports web**, il est admis de présenter les listes et énumération de la manière suivante, afin de ne pas surcharger l’affichage.
 
-- Une première idée
-- Une deuxième idée
-- Une dernière idée
+Exemple
+> - Une première idée
+> - Une deuxième idée
+> - Une dernière idée
 
