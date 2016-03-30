@@ -1,6 +1,8 @@
-# Bienvenue sur le wiki de ANFH GE API TEMP !
+> # Bienvenue sur le wiki de l'application de saisie du PAR
 
 ## Utilisation
+
+- [Conseils de saisie](Conseils-de-saisie)
 
 ## Production
 
@@ -8,4 +10,5 @@
 
 ## Développement
 
+- [Modèle de branchement](Modèle-de-branchement)
 - [Iconset du PAR](Iconset-du-PAR)
