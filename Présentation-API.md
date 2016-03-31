@@ -1,6 +1,6 @@
 L'API de Gesform Evolution est prévue pour permettre des interactions entre le système métier et d'autres systèmes.
 
-L'application du PAR implante, de manière temporaire, la partie de l'API concernant les plans d'actions régionaux. Elle devrait permettre au site institutionnel [ANFH.fr](http://www.anfh.fr) de présenter les plans d'actions régionaux.
+L'application du PAR implante, de manière temporaire, la partie de l'API concernant les plans d'actions régionaux. Elle devrait permettre au site institutionnel [ANFH.fr](http://www.anfh.fr) de présenter les plans d'actions régionaux avant que Gesform Evolution ne soit prêt à les fournir.
 
 ## Spécifications
 
