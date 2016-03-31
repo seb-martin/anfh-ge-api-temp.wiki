@@ -6,7 +6,7 @@ L'application du PAR implante, de manière temporaire, la partie de l'API concer
 
 La spécification de l'API est consignée dans le document [Gesform Evolution - API v1](https://docs.google.com/document/d/1mGhBQKpE_jTKBTFomEtEWp3L7fZFS5dYFgcQWklF6lk/edit?usp=sharing).
 
-Parmi toutes les ressources décrites dans la spécification, seules les ressources suivantes sont fournis par l'application du PAR :
+Parmi les ressources décrites dans la spécification, seules les ressources concernant les pland d'actions régionaux sont fournis par l'application du PAR :
 
 - Région Formation : `/api/v1/par/regions`
 - Action Formation : `/api/v1/par/actions`
