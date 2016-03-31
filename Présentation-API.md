@@ -1,0 +1,260 @@
+L'API de Gesform Evolution est prévue pour permettre des interactions entre le système métier et d'autres systèmes.
+
+L'application du PAR implante, de manière temporaire, la partie de l'API concernant les plans d'actions régionaux. Elle devrait permettre au site institutionnel [ANFH.fr](http://www.anfh.fr) de présenter les plans d'actions régionaux.
+
+## Spécifications
+
+La spécification de l'API est disponible à l'adresse <https://docs.google.com/document/d/1mGhBQKpE_jTKBTFomEtEWp3L7fZFS5dYFgcQWklF6lk/edit?usp=sharing>
+
+Parmi toutes les ressources décrites dans la spécification, seules les ressources suivantes sont fournis par l'application du PAR :
+
+- Région Formation : `/api/v1/par/regions`
+- Action Formation : `/api/v1/par/actions`
+- Axe Formation : `/api/v1/par/axes`
+
+## Accès
+
+L'API est accessible à l'adresse <https://gesform-api.anfh.fr>.
+
+On dispose donc des points d'accès suivants :
+
+- Région Formation : <https://gesform-api.anfh.fr/api/v1/par/regions>
+- Action Formation : <https://gesform-api.anfh.fr/api/v1/par/actions>
+- Axe Formation : <https://gesform-api.anfh.fr/api/v1/par/axes>
+
+## Exemples
+
+### Régions de formation
+
+> Liste de toutes les régions de formation triées par dénomination
+
+<https://gesform-api.anfh.fr/api/v1/par/regions?offset=0&limit=30&sortedBy=denomination>
+
+```json
+{
+    "total": 26,
+    "items": [
+        {
+            "code": "ALP",
+            "denomination": "Alpes"
+        },
+        {
+            "code": "ALS",
+            "denomination": "Alsace"
+        },
+        {
+            "code": "AQU",
+            "denomination": "Aquitaine"
+        },
+        {
+            "code": "AUV",
+            "denomination": "Auvergne"
+        },
+        {
+            "code": "BAS",
+            "denomination": "Basse-Normandie"
+        },
+        {
+            "code": "BGN",
+            "denomination": "Bourgogne"
+        },
+        {
+            "code": "BRE",
+            "denomination": "Bretagne"
+        },
+        {
+            "code": "CEN",
+            "denomination": "Centre"
+        },
+        {
+            "code": "CHA",
+            "denomination": "Champagne-Ardenne"
+        },
+        {
+            "code": "COR",
+            "denomination": "Corse"
+        },
+        {
+            "code": "FRA",
+            "denomination": "Franche-Comté"
+        },
+        {
+            "code": "DGY",
+            "denomination": "Guyane"
+        },
+        {
+            "code": "HAU",
+            "denomination": "Haute-Normandie"
+        },
+        {
+            "code": "IDF",
+            "denomination": "Ile-De-France"
+        },
+        {
+            "code": "LAN",
+            "denomination": "Languedoc-Rousillon"
+        },
+        {
+            "code": "LIM",
+            "denomination": "Limousin"
+        },
+        {
+            "code": "LOR",
+            "denomination": "Lorraine"
+        },
+        {
+            "code": "DMA",
+            "denomination": "Martinique"
+        },
+        {
+            "code": "MID",
+            "denomination": "Midi-Pyrénées"
+        },
+        {
+            "code": "NOR",
+            "denomination": "Nord-Pas de Calais"
+        },
+        {
+            "code": "REU",
+            "denomination": "Océan Indien"
+        },
+        {
+            "code": "PAY",
+            "denomination": "Pays de la Loire"
+        },
+        {
+            "code": "PIC",
+            "denomination": "Picardie"
+        },
+        {
+            "code": "POI",
+            "denomination": "Poitou-Charentes"
+        },
+        {
+            "code": "PRO",
+            "denomination": "Provence-Alpes-Côte-d'Azur"
+        },
+        {
+            "code": "RHO",
+            "denomination": "Rhône"
+        }
+    ]
+}
+```
+
+### Axes de formation
+
+> Liste des axes de formation 2017 de la délégation Picardie (`PIC`).
+
+<https://gesform-api.anfh.fr/api/v1/par/axes?region=PIC&exercice=2017>
+
+```json
+{
+    "total": 6,
+    "items": [
+        {
+            "region": "PIC",
+            "exercice": 2017,
+            "num": 2,
+            "intitule": "bien connaitre l'environnement hospitalier et l'évolution des conditions de travail",
+            "id": "AVPBvNTBE9FPTnNbTrm_"
+        },
+        {
+            "region": "PIC",
+            "exercice": 2017,
+            "num": 5,
+            "intitule": "accompagner le parcours professionnel des agents",
+            "id": "AVPBvwb-E9FPTnNbTrnC"
+        },
+        {
+            "region": "PIC",
+            "exercice": 2017,
+            "num": 6,
+            "intitule": "prévention des Risques Psycho-Sociaux (RPS) et amélioration de la Qualité de Vie au Travail (QVT)",
+            "id": "AVPBwiY4E9FPTnNbTrnE"
+        },
+        {
+            "region": "PIC",
+            "exercice": 2017,
+            "num": 1,
+            "intitule": "améliorer la connaissance des publics et des pathologies",
+            "id": "AVPBu2uvE9FPTnNbTrm-"
+        },
+        {
+            "region": "PIC",
+            "exercice": 2017,
+            "num": 3,
+            "intitule": "mettre en oeuvre une politique GPMC",
+            "id": "AVPBvchiE9FPTnNbTrnA"
+        },
+        {
+            "region": "PIC",
+            "exercice": 2017,
+            "num": 4,
+            "intitule": "professionnaliser l'ensemble des acteurs de la formation",
+            "id": "AVPBvi0FE9FPTnNbTrnB"
+        }
+    ]
+}
+```
+
+### Actions de formation
+
+> Liste des 2 premières actions de formation 2016 de la délégation Picardie (`PIC`).
+
+<https://gesform-api.anfh.fr/api/v1/par/actions?region=PIC&exercice=2016&offset=0&limit=2>
+
+```json
+{
+    "total": 55,
+    "items": [
+        {
+            "region": "PIC",
+            "intitule": "MAINTIEN DANS L'EMPLOI, RECLASSEMENT PROFESSIONNEL ET RECONVERSION : OUTILS, DISPOSITIFS ET ACCOMPAGNEMENT",
+            "nature": "C",
+            "contexte": "Un nombre important de dossiers traités en commissions départementales de réformes, en comité médical départemental, par les services de médecine du travail, l’encadrement, les DRH ou les directions fonctionnelles témoignent de l’usure au travail.\n\nCe constat montre qu’il est nécessaire de mettre en place et/ou renforcer la mise en place de dispositifs pour maintenir et reclasser les personnels de la Fonction Publique Hospitalière.",
+            "objectifs": "*   **S’approprier** les outils et dispositifs existants.\n*   **Mener** une réflxion et mettre en place un dispositif dans son établissement.\n*   **Accompagner** les agents concernés à chaque étape de changement de son parcours professionnel",
+            "titulaire": "ADECCO TRAINING",
+            "publics": [
+                "Personnels de la DRH, membres du CHSCT, médecins du travail, directions des soins"
+            ],
+            "modules": [
+                {
+                    "num": 1,
+                    "intitule": "MAINTIEN DANS L'EMPLOI, RECLASSEMENT PROFESSIONNEL ET RECONVERSION : OUTILS, DISPOSITIFS ET ACCOMPAGNEMENT",
+                    "programme": "**JOUR 1**\n\n**Les textes en vigueur :**\n\n• Partage des définitions des différents termes (ex: incapacité/invalidité/inaptitude ; reconversion/reclassement).\n\n• Les obligations respectives de l’employeur public et des agents concernés.\n\n• Dispositifs existants.\n\n• Exemples concrets.\n\n• Opportunités et contraintes de mise en œuvre.\n\n• Diagnostic : typologie des agents en situation d’usure professionnelle, dispositifs associés.\n\n• Travail individuel d’analyse.\n\n• Grille de questionnement.\n\n• Forces et priorités d’action.\n\n• Dispositifs, aides fiancières, réseaux régionaux.\n\n• Étude de cas.\n\n• Fiches de synthèse.\n\n**JOUR 2**\n\n**Cas concrets :**\n\n• La posture en situation.\n\n• Les techniques d’écoute, de questionnement de coaching.\n\n• Les différentes étapes de l’entretien.\n\n• La communication non violente.\n\n• Simulations d’entretiens.\n\n• Accueil d’un agent en situation de souffrance.\n\n• Gestion de conflt.\n\n• Retour d’un agent après une longue maladie.\n\n• Traitement d’une situation de mobilité insatisfaisante.\n\n• Stratégies et Plans d’action.\n\n**Situations prioritaires, plan d’action :**\n\n• Agent concerné.\n\n• Problématique clé.\n\n• Solutions envisagées.\n\n• Dispositifs activables.\n\n• Acteurs, partenaire à solliciter.\n\n• Prochaines étapes.",
+                    "duree": "P2D"
+                }
+            ],
+            "planifications": [],
+            "exercice": 2016,
+            "code": "AFC22",
+            "id": "12539"
+        },
+        {
+            "region": "PIC",
+            "intitule": "VERS LE BIEN-ÊTRE AU TRAVAIL",
+            "nature": "R",
+            "contexte": "Diverses situations de stress, de risques, la plupart du temps induites par des patients en situation de détresse tant au niveau social, économique qu’au niveau psychologique, peuvent modifier l’équilibre physique et mental des professionnels de la FPH. L’évolution du contexte économique et social impacte l’organisation du travail (restructuration, délocalisation, réorganisation territoriale...) modifie la perception qu’a le salarié de sa place et de son rôle dans l’établissement. La médiatisation des faits dramatiques survenus dans certaines entreprises, a mis en évidence la nécessité d’appréhender et de prévenir les risques psychosociaux. La jurisprudence progressivement s’est adaptée à la réalité, conduisant les pouvoirs publics à réglementer et encadrer cette approche de la souffrance au travail.\n\nIl est donc nécessaire de pouvoir identifier et prévenir les risques psychosociaux afin d’améliorer les conditions de travail des agents de la FPH.",
+            "objectifs": "*   **Clarifier** la représentation des notions de stress, mal-être et bien-être.\n*   **Définir** les composantes de la souffrance au travail, de l’usure professionnelle et apprendre à y remédier.\n*   **Identifier** les leviers de bien-être au plan individuel et collectif.",
+            "titulaire": "DEMETER SANTE",
+            "publics": [
+                "Tout public\n\n**DATES ET LIEU**\n\n**ANFH PICARDIE**\n\n**Groupe 1**\n\n20.21.22|04|2016\n\n20|05|2016\n\n**Groupe 2**\n\n14.15.16|09|2016\n\n03|10|2016\n\n**Groupe 3**\n\n08.09.10|11|2016\n\n01|12|2016"
+            ],
+            "modules": [
+                {
+                    "num": 1,
+                    "intitule": "VERS LE BIEN-ÊTRE AU TRAVAIL",
+                    "programme": "**JOUR 1**\n\n**Comprendre et promouvoir le cheminement qui conduit des RPS au bien-être au travail.**\n\n• Mal-être et souffrances au travail : état des lieux.\n\n• Les RPS aujourd’hui, les 4 groupes de RPS.\n\n• L’usure professionnelle, naissance de la notion d’usure professionnelle au burn-out.\n\n• Les mécanismes qui conduisent à l’usure professionnelle.\n\n• Les facteurs de la souffrance au travail et de l’usure professionnelle.\n\n• Identification des facteurs de risques personnels.\n\n**JOUR 2**\n\n**Comprendre et promouvoir le cheminement qui conduit des RPS au bien-être au travail.**\n\n• Le stress, le moteur de l’action.\n\n• Les apports de neurosciences à la compréhension du stress.\n\n• Sortir du mal-être au travail.\n\n• La définition de la qualité de vie au travail.\n\n• Les leviers du bien-être au travail.\n\n• Les ressources propres au milieu du travail.\n\n**JOUR 3**\n\n**Développer ses compétences pour gérer les émotions négatives et renforcer les habiletés pour favoriser les émotions positives.**\n\n• Les apports pratiques de la psychologie positive.\n\n• Les techniques physiques d’apaisement, de retour au calme intérieur.\n\n• Les 2 modes de traitement des informations sources de stress.\n\n• Le stress au travail, les grandes catégories de stress.\n\n• Le ré-encodage des situations stressantes ou contrariantes.\n\n**JOUR 4**\n\n**Comprendre les liens entre bien-être et bien faire au travail.**\n\n• Les pistes d’action pour un renouvellement des pratiques.\n\n• Le travail à cœur et le cœur de métier.\n\n**Développer des expériences professionnelles porteuses de sens.**\n\n• Les expériences professionnelles porteuses de sens.\n\n• Les 3 dimensions du sens et du temps.\n\n• L’issue pratique : la pensée réflexive.\n\n• L’ouverture à la pensée élargie",
+                    "duree": "P4D"
+                }
+            ],
+            "planifications": [],
+            "exercice": 2016,
+            "code": "AFR35",
+            "id": "12526"
+        }
+    ]
+}
+```
+
