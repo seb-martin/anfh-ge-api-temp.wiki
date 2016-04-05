@@ -133,4 +133,6 @@ git push
 
 ### Supprimer la branche `hotfix-*`
 
+```sh
 git branch -d hotfix-1.2.1
+```
