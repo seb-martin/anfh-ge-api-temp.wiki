@@ -258,3 +258,94 @@ On dispose donc des points d'accès suivants :
 }
 ```
 
+> Une action factice mais plus complétée
+
+```json
+{
+    "region": "PIC",
+    "exercice": 2018,
+    "code": "EXEMPLE SM",
+    "axe": {
+        "num": 1,
+        "intitule": "Lorem ipsum dolor sit amet",
+        "id": "AVPxNSgQIR9-2yyjW7RQ"
+    },
+    "intitule": "Prise en main des outils de bureautique",
+    "contexte": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur at sapien orci. Aliquam tincidunt arcu nisl, in ornare magna pharetra sit amet. Fusce vitae egestas lorem. Donec congue ipsum quis dignissim dapibus. Ut quis sapien fringilla, luctus lectus non, accumsan sapien. In tempus ligula sit amet odio rhoncus, sed varius augue mollis. Curabitur blandit nisi sed erat eleifend, at malesuada nisl pretium. Praesent ipsum orci, lobortis semper nisi ac, laoreet ultricies elit. Etiam bibendum condimentum quam. Aenean ultricies lacus ante, ut ullamcorper arcu condimentum mattis. Vestibulum venenatis lorem nec tincidunt auctor. Cras ipsum risus, blandit sit amet eleifend at, pretium porta sapien. Aliquam condimentum dictum risus vitae venenatis. Nullam ornare efficitur lectus sit amet rutrum.",
+    "objectifs": "In varius aliquam est et fermentum. Etiam eu gravida ligula, eget commodo est. Phasellus auctor odio in elementum efficitur. Fusce id risus eu risus auctor fringilla. Donec vel posuere eros, quis mattis velit. Aenean pharetra, lorem eget fringilla facilisis, tortor magna ornare dolor, maximus vestibulum nisl augue eget ante. Vivamus quis ligula sapien. Cras nec sagittis urna, bibendum posuere quam. Vivamus feugiat, sapien a consequat interdum, urna est dapibus nisi, porta blandit leo urna vel turpis. Fusce in blandit risus. Morbi sit amet urna id turpis aliquam ultrices. Donec vel malesuada arcu. Vivamus facilisis, elit at bibendum auctor, orci ante luctus lectus, ac dignissim odio erat sed lacus. Ut turpis diam, blandit sit amet condimentum eget, imperdiet eget dui. Sed a mi id lacus ullamcorper dignissim.",
+    "autre": "Cras vitae euismod arcu. Nunc vitae gravida turpis, quis dapibus massa. Proin lacinia nulla non erat luctus, eu posuere orci tincidunt. Duis eget hendrerit tellus. In eu faucibus nunc, eget posuere est. Proin iaculis ante quis luctus auctor. Duis iaculis felis sit amet mauris congue, a sagittis ante aliquam. Vestibulum commodo elit est, at gravida augue ultricies viverra.",
+    "typologie": {
+        "code": "1",
+        "libelle": "Formation professionnelle initiale"
+    },
+    "titulaire": "AFPA",
+    "nature": "R",
+    "publics": [
+        "Agent(e) d'entretien des espaces verts",
+        "Architecte / Urbaniste du SI",
+        "Audioprothésiste"
+    ],
+    "modules": [
+        {
+            "num": 1,
+            "intitule": "Initiation Excel",
+            "contexte": "Suspendisse facilisis mollis diam, et blandit nunc consectetur at. Phasellus vestibulum vulputate nunc, non vulputate dui pulvinar id. Nam ut imperdiet libero, sed consequat risus. Maecenas ut neque neque. Duis quis ullamcorper massa. Maecenas et ex facilisis, vehicula nulla ac, interdum eros. In hac habitasse platea dictumst. In efficitur accumsan posuere. Nam ultrices maximus ipsum, sit amet vehicula urna vestibulum vel. Aliquam lorem augue, mollis in efficitur ut, semper in est. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.",
+            "objectifs": "Donec tincidunt elit enim, ac fermentum tortor mattis in. Vestibulum ut nisl quam. Etiam interdum augue non tellus scelerisque, in lobortis magna vulputate. Pellentesque fringilla libero ac tellus varius, et tempus sapien fermentum. Maecenas at nibh eu odio interdum cursus. Pellentesque consectetur tempor nulla et feugiat. Ut varius blandit lorem, at consequat urna iaculis volutpat. Proin varius sit amet libero quis venenatis. Vestibulum ullamcorper urna id sagittis mollis. Cras ornare est libero, sit amet congue diam sodales et.",
+            "programme": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur at sapien orci. Aliquam tincidunt arcu nisl, in ornare magna pharetra sit amet. Fusce vitae egestas lorem. Donec congue ipsum quis dignissim dapibus. Ut quis sapien fringilla, luctus lectus non, accumsan sapien. In tempus ligula sit amet odio rhoncus, sed varius augue mollis. Curabitur blandit nisi sed erat eleifend, at malesuada nisl pretium. Praesent ipsum orci, lobortis semper nisi ac, laoreet ultricies elit. Etiam bibendum condimentum quam. Aenean ultricies lacus ante, ut ullamcorper arcu condimentum mattis. Vestibulum venenatis lorem nec tincidunt auctor. Cras ipsum risus, blandit sit amet eleifend at, pretium porta sapien. Aliquam condimentum dictum risus vitae venenatis. Nullam ornare efficitur lectus sit amet rutrum.",
+            "duree": "P5D",
+            "formateur": "AFPA",
+            "publics": [
+                "Agent(e) d'entretien des espaces verts",
+                "Architecte / Urbaniste du SI"
+            ]
+        },
+        {
+            "num": 2,
+            "intitule": "Initiation Word",
+            "contexte": "In varius aliquam est et fermentum. Etiam eu gravida ligula, eget commodo est. Phasellus auctor odio in elementum efficitur. Fusce id risus eu risus auctor fringilla. Donec vel posuere eros, quis mattis velit. Aenean pharetra, lorem eget fringilla facilisis, tortor magna ornare dolor, maximus vestibulum nisl augue eget ante. Vivamus quis ligula sapien. Cras nec sagittis urna, bibendum posuere quam. Vivamus feugiat, sapien a consequat interdum, urna est dapibus nisi, porta blandit leo urna vel turpis. Fusce in blandit risus. Morbi sit amet urna id turpis aliquam ultrices. Donec vel malesuada arcu. Vivamus facilisis, elit at bibendum auctor, orci ante luctus lectus, ac dignissim odio erat sed lacus. Ut turpis diam, blandit sit amet condimentum eget, imperdiet eget dui. Sed a mi id lacus ullamcorper dignissim.",
+            "objectifs": "Cras vitae euismod arcu. Nunc vitae gravida turpis, quis dapibus massa. Proin lacinia nulla non erat luctus, eu posuere orci tincidunt. Duis eget hendrerit tellus. In eu faucibus nunc, eget posuere est. Proin iaculis ante quis luctus auctor. Duis iaculis felis sit amet mauris congue, a sagittis ante aliquam. Vestibulum commodo elit est, at gravida augue ultricies viverra.",
+            "programme": "Suspendisse facilisis mollis diam, et blandit nunc consectetur at. Phasellus vestibulum vulputate nunc, non vulputate dui pulvinar id. Nam ut imperdiet libero, sed consequat risus. Maecenas ut neque neque. Duis quis ullamcorper massa. Maecenas et ex facilisis, vehicula nulla ac, interdum eros. In hac habitasse platea dictumst. In efficitur accumsan posuere. Nam ultrices maximus ipsum, sit amet vehicula urna vestibulum vel. Aliquam lorem augue, mollis in efficitur ut, semper in est. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.",
+            "duree": "P5D",
+            "formateur": "AFPA",
+            "publics": [
+                "Audioprothésiste"
+            ]
+        }
+    ],
+    "planifications": [
+        {
+            "calendrier": [
+                {
+                    "debut": "2016-05-09",
+                    "fin": "2016-05-13",
+                    "ville": "PARIS",
+                    "detail": "Module 1"
+                },
+                {
+                    "debut": "2016-05-16",
+                    "fin": "2016-05-21",
+                    "ville": "PARIS",
+                    "detail": "Module 2"
+                }
+            ]
+        },
+        {
+            "calendrier": [
+                {
+                    "debut": "2016-07-04",
+                    "fin": "2016-07-08",
+                    "ville": "Marseille",
+                    "detail": "Module 1"
+                },
+                {
+                    "debut": "2016-11-14",
+                    "fin": "2016-11-19",
+                    "ville": "Marseille",
+                    "detail": "Module 2"
+                }
+            ]
+        }
+    ],
+    "id": "AVPxM__qIR9-2yyjW7RO"
+}
+```
