@@ -319,14 +319,14 @@ On dispose donc des points d'accès suivants :
         {
             "calendrier": [
                 {
-                    "debut": "2016-05-09",
-                    "fin": "2016-05-13",
+                    "debut": "2018-05-07",
+                    "fin": "2018-05-11",
                     "ville": "PARIS",
                     "detail": "Module 1"
                 },
                 {
-                    "debut": "2016-05-16",
-                    "fin": "2016-05-21",
+                    "debut": "2018-05-14",
+                    "fin": "2018-05-18",
                     "ville": "PARIS",
                     "detail": "Module 2"
                 }
@@ -335,14 +335,14 @@ On dispose donc des points d'accès suivants :
         {
             "calendrier": [
                 {
-                    "debut": "2016-07-04",
-                    "fin": "2016-07-08",
+                    "debut": "2018-07-09",
+                    "fin": "2018-07-13",
                     "ville": "Marseille",
                     "detail": "Module 1"
                 },
                 {
-                    "debut": "2016-11-14",
-                    "fin": "2016-11-19",
+                    "debut": "2018-11-12",
+                    "fin": "2018-11-16",
                     "ville": "Marseille",
                     "detail": "Module 2"
                 }
