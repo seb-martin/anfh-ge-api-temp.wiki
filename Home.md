@@ -2,7 +2,8 @@
 
 ## Interface Utilisateur
 
-- [Présentation](https://docs.google.com/presentation/d/18xqyZhL_Mxsf8J81SdVtEn01JgwYRo1ppIJ1dRDphEU/pub?start=false&loop=false&delayms=3000)
+- [Présentation : le pourquoi](https://docs.google.com/presentation/d/18xqyZhL_Mxsf8J81SdVtEn01JgwYRo1ppIJ1dRDphEU/pub?start=false&loop=false&delayms=3000)
+- [Présentation : le comment](https://docs.google.com/presentation/d/18xqyZhL_Mxsf8J81SdVtEn01JgwYRo1ppIJ1dRDphEU/pub?start=false&loop=false&delayms=3000)
 - [Conseils de saisie](Conseils-de-saisie)
 
 ## Interface Applicative
