@@ -49,6 +49,10 @@ git branch -d maFonctionalite
 git push origin develop
 ```
 
+### Travailler avec une branche spécifique partagée
+
+On peut vouloir travailler sur une branche spécifique *partagée*, existante sur GitHub. Voir [Merging Development Branches into Master](https://github.com/geodynamics/specfem3d/wiki/Merging-Development-Branches-into-Master) pour les commandes `git` permettant de gérer la branche distante.
+
 ## Release Branch
 
 Une branche `release-*` est une branche intermédiaire entre la branche `develop` et la branche `master`.
