@@ -38,6 +38,20 @@ Les développeurs sont invités **à ne pas travailler directement sur la branch
 git checkout -b maFonctionalite develop
 ```
 
+### Rebaser
+
+Lorsque l'on travaille sur une branche spécifique, des mises à jour de la branche `develop` peuvent avoir lieux.
+Il convient alors de *rebaser* sa branche spécifique (ie raccrocher la branche spécifique sur le dernier commit de la branche `develop`).
+
+```sh
+git stash
+git checkout develop
+git pull
+git checkout maFonctionnalite
+git rebase develop
+git stash pop
+```
+
 ### Incorporer la branche spécifique
 
 Une fois le développement de la fonctionnalité terminée, la branche spécifique doit être incorporée à la branche `develop`, puis supprimée. La branche locale `develop` doit ensuite être "poussée" sur `origin/develop`.
