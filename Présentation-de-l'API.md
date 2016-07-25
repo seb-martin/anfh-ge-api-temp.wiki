@@ -76,8 +76,27 @@ https://gesform-api.anfh.fr/api/v1/anfh/centresbc?region=ALP&offset=0&limit=2&so
 }
 ```
 
+> Centre de bilan de compétence d'identifiant `43238`
 
-### Régions de formation
+<https://gesform-api.anfh.fr/api/v1/anfh/centresbc/43238>
+
+```json
+{
+	"id": 43238,
+	"derniereModif": "2015-11-29T23:00:00.000Z",
+	"region": "ALP",
+	"idOrg": 455428,
+	"raisonSociale": "GOELAN / MONTBONNOT ST MARTIN",
+	"siret": "79017163100019",
+	"nda": "82380545638",
+	"adresse": {
+		"nom": "GOELAN BOURGOIN JAILLEU",
+		"cpLocalite": "38300 BOURGOIN JALLIEU"
+	}
+}
+```
+
+### PAR : Régions de formation
 
 > Liste de toutes les régions de formation triée par dénomination
 
@@ -85,113 +104,139 @@ https://gesform-api.anfh.fr/api/v1/anfh/centresbc?region=ALP&offset=0&limit=2&so
 
 ```json
 {
-    "total": 26,
-    "items": [
-        {
-            "code": "ALP",
-            "denomination": "Alpes"
-        },
-        {
-            "code": "ALS",
-            "denomination": "Alsace"
-        },
-        {
-            "code": "AQU",
-            "denomination": "Aquitaine"
-        },
-        {
-            "code": "AUV",
-            "denomination": "Auvergne"
-        },
-        {
-            "code": "BAS",
-            "denomination": "Basse-Normandie"
-        },
-        {
-            "code": "BGN",
-            "denomination": "Bourgogne"
-        },
-        {
-            "code": "BRE",
-            "denomination": "Bretagne"
-        },
-        {
-            "code": "CEN",
-            "denomination": "Centre"
-        },
-        {
-            "code": "CHA",
-            "denomination": "Champagne-Ardenne"
-        },
-        {
-            "code": "COR",
-            "denomination": "Corse"
-        },
-        {
-            "code": "FRA",
-            "denomination": "Franche-Comté"
-        },
-        {
-            "code": "DGY",
-            "denomination": "Guyane"
-        },
-        {
-            "code": "HAU",
-            "denomination": "Haute-Normandie"
-        },
-        {
-            "code": "IDF",
-            "denomination": "Ile-De-France"
-        },
-        {
-            "code": "LAN",
-            "denomination": "Languedoc-Rousillon"
-        },
-        {
-            "code": "LIM",
-            "denomination": "Limousin"
-        },
-        {
-            "code": "LOR",
-            "denomination": "Lorraine"
-        },
-        {
-            "code": "DMA",
-            "denomination": "Martinique"
-        },
-        {
-            "code": "MID",
-            "denomination": "Midi-Pyrénées"
-        },
-        {
-            "code": "NOR",
-            "denomination": "Nord-Pas de Calais"
-        },
-        {
-            "code": "REU",
-            "denomination": "Océan Indien"
-        },
-        {
-            "code": "PAY",
-            "denomination": "Pays de la Loire"
-        },
-        {
-            "code": "PIC",
-            "denomination": "Picardie"
-        },
-        {
-            "code": "POI",
-            "denomination": "Poitou-Charentes"
-        },
-        {
-            "code": "PRO",
-            "denomination": "Provence-Alpes-Côte-d'Azur"
-        },
-        {
-            "code": "RHO",
-            "denomination": "Rhône"
-        }
-    ]
+	"total": 26,
+	"items": [
+		{
+			"code": "ALP",
+			"denomination": "Alpes",
+			"derniereModif": "2016-06-03T16:14:48.354Z"
+		},
+		{
+			"code": "ALS",
+			"denomination": "Alsace",
+			"derniereModif": "2016-06-03T16:14:48.264Z"
+		},
+		{
+			"code": "AQU",
+			"denomination": "Aquitaine",
+			"derniereModif": "2016-06-03T16:14:48.354Z"
+		},
+		{
+			"code": "AUV",
+			"denomination": "Auvergne",
+			"derniereModif": "2016-06-03T16:14:48.429Z"
+		},
+		{
+			"code": "BAS",
+			"denomination": "Basse-Normandie",
+			"derniereModif": "2016-06-03T16:14:48.355Z"
+		},
+		{
+			"code": "BGN",
+			"denomination": "Bourgogne",
+			"derniereModif": "2016-06-03T16:14:48.429Z"
+		},
+		{
+			"code": "BRE",
+			"denomination": "Bretagne",
+			"derniereModif": "2016-06-03T16:14:48.264Z"
+		},
+		{
+			"code": "CEN",
+			"denomination": "Centre",
+			"derniereModif": "2016-06-03T16:14:48.368Z"
+		},
+		{
+			"code": "CHA",
+			"denomination": "Champagne-Ardenne",
+			"derniereModif": "2016-06-03T16:14:48.368Z"
+		},
+		{
+			"code": "COR",
+			"denomination": "Corse",
+			"derniereModif": "2016-06-03T16:14:48.368Z"
+		},
+		{
+			"code": "FRA",
+			"denomination": "Franche-Comté",
+			"derniereModif": "2016-06-03T16:14:48.368Z"
+		},
+		{
+			"code": "DGY",
+			"denomination": "Guyane",
+			"derniereModif": "2016-06-03T16:14:48.303Z"
+		},
+		{
+			"code": "HAU",
+			"denomination": "Haute-Normandie",
+			"derniereModif": "2016-06-03T16:14:48.303Z"
+		},
+		{
+			"code": "IDF",
+			"denomination": "Ile-De-France",
+			"derniereModif": "2016-06-03T16:14:48.264Z"
+		},
+		{
+			"code": "LAN",
+			"denomination": "Languedoc-Rousillon",
+			"derniereModif": "2016-06-03T16:14:48.430Z"
+		},
+		{
+			"code": "LIM",
+			"denomination": "Limousin",
+			"derniereModif": "2016-06-03T16:14:48.303Z"
+		},
+		{
+			"code": "LOR",
+			"denomination": "Lorraine",
+			"derniereModif": "2016-06-03T16:14:48.304Z"
+		},
+		{
+			"code": "DMA",
+			"denomination": "Martinique",
+			"derniereModif": "2016-06-03T16:14:48.264Z"
+		},
+		{
+			"code": "MID",
+			"denomination": "Midi-Pyrénées",
+			"derniereModif": "2016-06-03T16:14:48.368Z"
+		},
+		{
+			"code": "NOR",
+			"denomination": "Nord-Pas de Calais",
+			"derniereModif": "2016-06-03T16:14:48.264Z"
+		},
+		{
+			"code": "REU",
+			"denomination": "Océan Indien",
+			"derniereModif": "2016-06-03T16:14:48.354Z"
+		},
+		{
+			"code": "PAY",
+			"denomination": "Pays de la Loire",
+			"derniereModif": "2016-06-03T16:14:48.429Z"
+		},
+		{
+			"code": "PIC",
+			"denomination": "Picardie",
+			"derniereModif": "2016-06-03T16:14:48.484Z"
+		},
+		{
+			"code": "POI",
+			"denomination": "Poitou-Charentes",
+			"derniereModif": "2016-06-03T16:14:48.303Z"
+		},
+		{
+			"code": "PRO",
+			"denomination": "Provence-Alpes-Côte-d'Azur",
+			"derniereModif": "2016-06-03T16:14:48.429Z"
+		},
+		{
+			"code": "RHO",
+			"denomination": "Rhône",
+			"derniereModif": "2016-06-03T16:14:48.354Z"
+		}
+	]
 }
 ```
 
