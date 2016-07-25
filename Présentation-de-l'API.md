@@ -367,7 +367,7 @@ https://gesform-api.anfh.fr/api/v1/anfh/centresbc?region=ALP&offset=0&limit=2&so
 
 
 
-> Une action factice mais plus complétée
+> Une action factice mais plus complète
 
 ```json
 {
