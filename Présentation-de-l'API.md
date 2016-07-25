@@ -304,61 +304,63 @@ https://gesform-api.anfh.fr/api/v1/anfh/centresbc?region=ALP&offset=0&limit=2&so
 
 ### Actions de formation
 
-> Liste des 2 premières actions de formation 2016 de la délégation Picardie (`PIC`).
+> Liste des 2 premières actions de formation 2017 de la délégation Picardie (`PIC`) affectées sur l'axe d'identifiant `AVPBu2uvE9FPTnNbTrm-` (axe numéro 1) et triée par intitulé.
 
-<https://gesform-api.anfh.fr/api/v1/par/actions?region=PIC&exercice=2016&offset=0&limit=2>
+<https://gesform-api.anfh.fr/api/v1/par/actions?region=PIC&exercice=2017&axe.id=AVPBu2uvE9FPTnNbTrm-&offset=0&limit=2&sortedBy=intitule>
 
 ```json
 {
-    "total": 55,
-    "items": [
-        {
-            "region": "PIC",
-            "intitule": "MAINTIEN DANS L'EMPLOI, RECLASSEMENT PROFESSIONNEL ET RECONVERSION : OUTILS, DISPOSITIFS ET ACCOMPAGNEMENT",
-            "nature": "C",
-            "contexte": "Un nombre important de dossiers traités en commissions départementales de réformes, en comité médical départemental, par les services de médecine du travail, l’encadrement, les DRH ou les directions fonctionnelles témoignent de l’usure au travail.\n\nCe constat montre qu’il est nécessaire de mettre en place et/ou renforcer la mise en place de dispositifs pour maintenir et reclasser les personnels de la Fonction Publique Hospitalière.",
-            "objectifs": "*   **S’approprier** les outils et dispositifs existants.\n*   **Mener** une réflxion et mettre en place un dispositif dans son établissement.\n*   **Accompagner** les agents concernés à chaque étape de changement de son parcours professionnel",
-            "titulaire": "ADECCO TRAINING",
-            "publics": [
-                "Personnels de la DRH, membres du CHSCT, médecins du travail, directions des soins"
-            ],
-            "modules": [
-                {
-                    "num": 1,
-                    "intitule": "MAINTIEN DANS L'EMPLOI, RECLASSEMENT PROFESSIONNEL ET RECONVERSION : OUTILS, DISPOSITIFS ET ACCOMPAGNEMENT",
-                    "programme": "**JOUR 1**\n\n**Les textes en vigueur :**\n\n• Partage des définitions des différents termes (ex: incapacité/invalidité/inaptitude ; reconversion/reclassement).\n\n• Les obligations respectives de l’employeur public et des agents concernés.\n\n• Dispositifs existants.\n\n• Exemples concrets.\n\n• Opportunités et contraintes de mise en œuvre.\n\n• Diagnostic : typologie des agents en situation d’usure professionnelle, dispositifs associés.\n\n• Travail individuel d’analyse.\n\n• Grille de questionnement.\n\n• Forces et priorités d’action.\n\n• Dispositifs, aides fiancières, réseaux régionaux.\n\n• Étude de cas.\n\n• Fiches de synthèse.\n\n**JOUR 2**\n\n**Cas concrets :**\n\n• La posture en situation.\n\n• Les techniques d’écoute, de questionnement de coaching.\n\n• Les différentes étapes de l’entretien.\n\n• La communication non violente.\n\n• Simulations d’entretiens.\n\n• Accueil d’un agent en situation de souffrance.\n\n• Gestion de conflt.\n\n• Retour d’un agent après une longue maladie.\n\n• Traitement d’une situation de mobilité insatisfaisante.\n\n• Stratégies et Plans d’action.\n\n**Situations prioritaires, plan d’action :**\n\n• Agent concerné.\n\n• Problématique clé.\n\n• Solutions envisagées.\n\n• Dispositifs activables.\n\n• Acteurs, partenaire à solliciter.\n\n• Prochaines étapes.",
-                    "duree": "P2D"
-                }
-            ],
-            "planifications": [],
-            "exercice": 2016,
-            "code": "AFC22",
-            "id": "12539"
-        },
-        {
-            "region": "PIC",
-            "intitule": "VERS LE BIEN-ÊTRE AU TRAVAIL",
-            "nature": "R",
-            "contexte": "Diverses situations de stress, de risques, la plupart du temps induites par des patients en situation de détresse tant au niveau social, économique qu’au niveau psychologique, peuvent modifier l’équilibre physique et mental des professionnels de la FPH. L’évolution du contexte économique et social impacte l’organisation du travail (restructuration, délocalisation, réorganisation territoriale...) modifie la perception qu’a le salarié de sa place et de son rôle dans l’établissement. La médiatisation des faits dramatiques survenus dans certaines entreprises, a mis en évidence la nécessité d’appréhender et de prévenir les risques psychosociaux. La jurisprudence progressivement s’est adaptée à la réalité, conduisant les pouvoirs publics à réglementer et encadrer cette approche de la souffrance au travail.\n\nIl est donc nécessaire de pouvoir identifier et prévenir les risques psychosociaux afin d’améliorer les conditions de travail des agents de la FPH.",
-            "objectifs": "*   **Clarifier** la représentation des notions de stress, mal-être et bien-être.\n*   **Définir** les composantes de la souffrance au travail, de l’usure professionnelle et apprendre à y remédier.\n*   **Identifier** les leviers de bien-être au plan individuel et collectif.",
-            "titulaire": "DEMETER SANTE",
-            "publics": [
-                "Tout public\n\n**DATES ET LIEU**\n\n**ANFH PICARDIE**\n\n**Groupe 1**\n\n20.21.22|04|2016\n\n20|05|2016\n\n**Groupe 2**\n\n14.15.16|09|2016\n\n03|10|2016\n\n**Groupe 3**\n\n08.09.10|11|2016\n\n01|12|2016"
-            ],
-            "modules": [
-                {
-                    "num": 1,
-                    "intitule": "VERS LE BIEN-ÊTRE AU TRAVAIL",
-                    "programme": "**JOUR 1**\n\n**Comprendre et promouvoir le cheminement qui conduit des RPS au bien-être au travail.**\n\n• Mal-être et souffrances au travail : état des lieux.\n\n• Les RPS aujourd’hui, les 4 groupes de RPS.\n\n• L’usure professionnelle, naissance de la notion d’usure professionnelle au burn-out.\n\n• Les mécanismes qui conduisent à l’usure professionnelle.\n\n• Les facteurs de la souffrance au travail et de l’usure professionnelle.\n\n• Identification des facteurs de risques personnels.\n\n**JOUR 2**\n\n**Comprendre et promouvoir le cheminement qui conduit des RPS au bien-être au travail.**\n\n• Le stress, le moteur de l’action.\n\n• Les apports de neurosciences à la compréhension du stress.\n\n• Sortir du mal-être au travail.\n\n• La définition de la qualité de vie au travail.\n\n• Les leviers du bien-être au travail.\n\n• Les ressources propres au milieu du travail.\n\n**JOUR 3**\n\n**Développer ses compétences pour gérer les émotions négatives et renforcer les habiletés pour favoriser les émotions positives.**\n\n• Les apports pratiques de la psychologie positive.\n\n• Les techniques physiques d’apaisement, de retour au calme intérieur.\n\n• Les 2 modes de traitement des informations sources de stress.\n\n• Le stress au travail, les grandes catégories de stress.\n\n• Le ré-encodage des situations stressantes ou contrariantes.\n\n**JOUR 4**\n\n**Comprendre les liens entre bien-être et bien faire au travail.**\n\n• Les pistes d’action pour un renouvellement des pratiques.\n\n• Le travail à cœur et le cœur de métier.\n\n**Développer des expériences professionnelles porteuses de sens.**\n\n• Les expériences professionnelles porteuses de sens.\n\n• Les 3 dimensions du sens et du temps.\n\n• L’issue pratique : la pensée réflexive.\n\n• L’ouverture à la pensée élargie",
-                    "duree": "P4D"
-                }
-            ],
-            "planifications": [],
-            "exercice": 2016,
-            "code": "AFR35",
-            "id": "12526"
-        }
-    ]
+	"total": 9,
+	"items": [
+		{
+			"region": "PIC",
+			"exercice": 2017,
+			"code": "AFR 12",
+			"axe": {
+				"num": 1,
+				"intitule": "Accompagner le parcours professionnel des agents",
+				"id": "AVPBu2uvE9FPTnNbTrm-"
+			},
+			"intitule": "Formations des agents Contrat aidé",
+			"contexte": "Les collectivités et les personnes morales de droit public mais aussi les personnes morales de droit privé chargées de la gestion d'un service public (régie de transport, établissement de soins) peuvent conclure des contrats uniques d'insertion (CUI), créés  par la loi du 1er décembre 2008 (en remplacement des contrats d'avenir et des contrats d'accompagnement dans l'emploi).\n\nLe contrat unique d'insertion - contrat d'accompagnement dans l'emploi (CUI-CAE) est ouvert aux \"personnes sans emploi rencontrant des difficultés sociales et professionnelles particulières d'accès à l'emploi\". Il est conclu pour une durée déterminée comprise en 6 et 24 mois et sa durée hebdomadaire de travail est au minimum de 20 heures.",
+			"objectifs": "L' ANFH Picardie vous offre un dispositif financier vous permettant de proposer à vos agents en contrat aidé en projet de formation, individuel ou collectif, qui sera intégralement pris en charge par l'ANFH sur les fonds régionaux.\n\n**Attention cette enveloppe financière est limitée.**\n\n**Ce que nous finançons :**\n- Les frais pédagogiques\n- Les frais de déplacement",
+			"autre": "**Comment en bénéficier**\n\nUne demande de prise en charge dûment signée par l'établissement est à  retourner à l'ANFH.\n\nPour recevoir la demande type de prise en charge, vous pouvez contacter : Cathy HAPPE",
+			"typologie": {
+				"code": "2",
+				"libelle": "Formation continue ou Développement des connaissances et des compétences"
+			},
+			"nature": "R",
+			"publics": [],
+			"modules": [],
+			"planifications": [],
+			"derniereModif": "2016-06-03T16:14:53.859Z",
+			"id": "AVP1fpu2IR9-2yyjW7SB"
+		},
+		{
+			"region": "PIC",
+			"exercice": 2017,
+			"code": "AFR 13",
+			"axe": {
+				"num": 1,
+				"intitule": "Accompagner le parcours professionnel des agents",
+				"id": "AVPBu2uvE9FPTnNbTrm-"
+			},
+			"intitule": "Formations des agents Contrat avenir",
+			"contexte": "Les emplois d’avenir ont pour ambition d’améliorer l’insertion professionnelle et l’accès à la qualification des jeunes peu ou pas qualifiés, confrontés à des difficultés particulières d’accès à l’emploi.\n\nLes emplois d’avenir (EA) doivent permettre aux jeunes d’accéder à une première expérience professionnelle reconnue sur le marché du travail et/ou acquérir des compétences leur permettant d’évoluer vers un autre emploi. \n\nPour plus d’informations, un site internet du Ministère du Travail et de l’Emploi dédié aux Emplois Avenir est consultable à l’adresse suivante : http://travail-emploi.gouv.fr/emplois-d-avenir,2189/\n\n**LE PARCOURS DE FORMATION :**\n\nChaque jeune devra se voir proposer une formation avec octroi à la fin de celle-ci d’une attestation de formation.\n\nCe parcours reposera sur un fort engagement des employeurs (tutorat, formation, capacité d’accompagnement, place…) et sur un accompagnement renforcé assuré essentiellement par les missions locales mais également Pôle emploi et Cap emploi (pour les travailleurs handicapés).\n\nVous trouverez les coordonnées des missions locales sur le site internet du réseau des Missions Locales de Picardie",
+			"objectifs": "L’ANFH peut  aider les établissements hospitaliers dans le financement de  parcours de formation individualisés après concertation entre le jeune en Contrat Emploi d’Avenir, l’établissement employeur et la mission locale. Une enveloppe de crédits délégués par l’Etat avec un montant pour chaque région permet de vous proposer leur prise en charge.\n\n**1° Le financement des formations des jeunes en contrat EAV**\n**Peuvent être prises en charge des formations :** \n- de remise à niveau\n- des préparations aux concours\n- des formations qualifiantes et diplômantes.\n\n**2° Le financement des formations du tuteur**\n\n**ATTENTION **: Les prises en charge ne peuvent porter que sur des formations réalisées pendant la durée du contrat de travail avec l’établissement hospitalier employeur.",
+			"autre": "**CE QUI EST FINANCE\n\nLa prise en charge sur les crédits spécifiques comprend :\n\nPour la formation du jeune :\n- Les frais pédagogiques\n- Les frais de déplacement\n- Les  25  %  du  salaire  restant  à  charge  de  l’établissement pour les formations diplômantes\n\nPour la formation du tuteur :\n- Les frais pédagogiques\n- Les frais de déplacement\n\nUne demande de prise en charge spécifique dûment signée par l’établissement est à retourner à l’ANFH accompagnée de la copie du contrat de travail de l’agent et de la convention de formation.\nIl est nécessaire d’établir une demande par agent",
+			"typologie": {
+				"code": "2",
+				"libelle": "Formation continue ou Développement des connaissances et des compétences"
+			},
+			"nature": "R",
+			"publics": [],
+			"modules": [],
+			"planifications": [],
+			"derniereModif": "2016-06-03T16:14:54.938Z",
+			"id": "AVP1fi7jIR9-2yyjW7SA"
+		}
+	]
 }
 ```
 
