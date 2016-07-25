@@ -455,6 +455,7 @@ https://gesform-api.anfh.fr/api/v1/anfh/centresbc?region=ALP&offset=0&limit=2&so
             ]
         }
     ],
+    "derniereModif": "2017-06-03T16:14:53.859Z",
     "id": "AVPxM__qIR9-2yyjW7RO"
 }
 ```
