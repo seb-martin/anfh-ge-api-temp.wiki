@@ -11,7 +11,7 @@ La spécification de l'API est consignée dans le document [Gesform Evolution - 
 Parmi les ressources décrites dans la spécification, seules les ressources concernant les centres de bilans de compétences et les plans d'actions régionaux sont fournies par le système temporaire :
 
 - Réferentiels ANFH
-  - Centres BC : `/api/v1/anfh/centresbc`
+  - Centre BC : `/api/v1/anfh/centresbc`
 - Plans Actions Régionaux (PAR)
   - Région Formation : `/api/v1/par/regions`
   - Action Formation : `/api/v1/par/actions`
@@ -24,7 +24,7 @@ L'API est accessible à l'adresse <https://gesform-api.anfh.fr>.
 On dispose donc des points d'accès suivants :
 
 - Réferentiels ANFH
-  - Centres BC : <https://gesform-api.anfh.fr/api/v1/anfh/centresbc>
+  - Centre BC : <https://gesform-api.anfh.fr/api/v1/anfh/centresbc>
 - Plans Actions Régionaux (PAR)
   - Région Formation : <https://gesform-api.anfh.fr/api/v1/par/regions>
   - Action Formation : <https://gesform-api.anfh.fr/api/v1/par/actions>
@@ -32,9 +32,53 @@ On dispose donc des points d'accès suivants :
 
 ## Exemples
 
+### Référentiels ANFH : Centre BC
+
+> Liste des 2 premiers centres de bilans de compétences de la délégation *Alpes* triée par raison sociale
+
+https://gesform-api.anfh.fr/api/v1/anfh/centresbc?region=ALP&offset=0&limit=2&sortedBy=raisonSociale
+
+```json
+{
+	"total": 5,
+	"items": [
+		{
+			"id": 44798,
+			"derniereModif": "2016-06-06T22:00:00.000Z",
+			"region": "ALP",
+			"idOrg": 481932,
+			"raisonSociale": "ALPHA ET OMEGA GRENOBLE",
+			"siret": "39214550400115",
+			"nda": "11940479594",
+			"site": "http://www.alphaetomega.com/",
+			"adresse": {
+				"nom": "ALPHA ET OMEGA",
+				"voie": "18 Rue DU LAC SAINT ANDRE",
+				"cpLocalite": "73370 LE BOURGET DU LAC"
+			}
+		},
+		{
+			"id": 44826,
+			"derniereModif": "2016-06-07T22:00:00.000Z",
+			"region": "ALP",
+			"idOrg": 480198,
+			"raisonSociale": "CENTRE INSTITUTIONNEL DE BILAN DE COMPETENCE ISERE",
+			"siret": "35275702500031",
+			"nda": "82380457538",
+			"site": "http://www.cibc-isere.fr",
+			"adresse": {
+				"nom": "CIBC VIENNE",
+				"voie": "30 AVENUE DU GENERAL LECLERC",
+				"cpLocalite": "38200 VIENNE"
+			}
+		}
+	]
+}```
+
+
 ### Régions de formation
 
-> Liste de toutes les régions de formation triées par dénomination
+> Liste de toutes les régions de formation triée par dénomination
 
 <https://gesform-api.anfh.fr/api/v1/par/regions?offset=0&limit=30&sortedBy=denomination>
 
