@@ -1,16 +1,21 @@
 L'API de Gesform Evolution est prévue pour permettre des interactions entre le système métier et d'autres systèmes.
 
-L'application du PAR implante, de manière temporaire, la partie de l'API concernant les plans d'actions régionaux. Elle devrait permettre au site institutionnel [ANFH.fr](http://www.anfh.fr) de présenter les plans d'actions régionaux avant que Gesform Evolution ne soit prêt à les fournir.
+Le système temporaire de l'API de Gesform Evolution est une implantation incomplète de l'API destinée à fournir les ressources nécessaires au site institutionnel [ANFH.fr](http://www.anfh.fr). Ce système présente les ressources concernant les centres de bilans de compétences et les plans d'actions régionaux.
 
 ## Spécifications
 
 La spécification de l'API est consignée dans le document [Gesform Evolution - API v1](https://docs.google.com/document/d/1mGhBQKpE_jTKBTFomEtEWp3L7fZFS5dYFgcQWklF6lk/edit?usp=sharing).
 
-Parmi les ressources décrites dans la spécification, seules les ressources concernant les pland d'actions régionaux sont fournis par l'application du PAR :
+## Ressources disponibles dans le système temporaire
 
-- Région Formation : `/api/v1/par/regions`
-- Action Formation : `/api/v1/par/actions`
-- Axe Formation : `/api/v1/par/axes`
+Parmi les ressources décrites dans la spécification, seules les ressources concernant les centres de bilans de compétences et les plans d'actions régionaux sont fournies par le système temporaire :
+
+- Réferentiels ANFH
+  - Centres BC : `/api/v1/anfh/centresbc`
+- Plans Actions Régionaux (PAR)
+  - Région Formation : `/api/v1/par/regions`
+  - Action Formation : `/api/v1/par/actions`
+  - Axe Formation : `/api/v1/par/axes`
 
 ## Accès
 
@@ -18,9 +23,12 @@ L'API est accessible à l'adresse <https://gesform-api.anfh.fr>.
 
 On dispose donc des points d'accès suivants :
 
-- Région Formation : <https://gesform-api.anfh.fr/api/v1/par/regions>
-- Action Formation : <https://gesform-api.anfh.fr/api/v1/par/actions>
-- Axe Formation : <https://gesform-api.anfh.fr/api/v1/par/axes>
+- Réferentiels ANFH
+  - Centres BC : <https://gesform-api.anfh.fr/api/v1/anfh/centresbc>
+- Plans Actions Régionaux (PAR)
+  - Région Formation : <https://gesform-api.anfh.fr/api/v1/par/regions>
+  - Action Formation : <https://gesform-api.anfh.fr/api/v1/par/actions>
+  - Axe Formation : <https://gesform-api.anfh.fr/api/v1/par/axes>
 
 ## Exemples
 
