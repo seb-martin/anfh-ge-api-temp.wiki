@@ -242,9 +242,9 @@ https://gesform-api.anfh.fr/api/v1/anfh/centresbc?region=ALP&offset=0&limit=2&so
 
 ### Axes de formation
 
-> Liste des axes de formation 2017 de la délégation Picardie (`PIC`).
+> Liste des axes de formation 2017 de la délégation Picardie (`PIC`) triée par numéro d'axe.
 
-<https://gesform-api.anfh.fr/api/v1/par/axes?region=PIC&exercice=2017>
+<https://gesform-api.anfh.fr/api/v1/par/axes?region=PIC&exercice=2017&sortedBy=num>
 
 ```json
 {
@@ -253,18 +253,10 @@ https://gesform-api.anfh.fr/api/v1/anfh/centresbc?region=ALP&offset=0&limit=2&so
 		{
 			"region": "PIC",
 			"exercice": 2017,
-			"num": 6,
-			"intitule": "Bien connaître l'environnement hospitalier et l'évolution des conditions de travail",
-			"derniereModif": "2016-06-03T16:14:48.430Z",
-			"id": "AVPBwiY4E9FPTnNbTrnE"
-		},
-		{
-			"region": "PIC",
-			"exercice": 2017,
-			"num": 5,
-			"intitule": "Améliorer la connaissance des publics et des pathologies",
-			"derniereModif": "2016-06-03T16:14:48.430Z",
-			"id": "AVPBvwb-E9FPTnNbTrnC"
+			"num": 1,
+			"intitule": "Accompagner le parcours professionnel des agents",
+			"derniereModif": "2016-06-03T16:14:48.800Z",
+			"id": "AVPBu2uvE9FPTnNbTrm-"
 		},
 		{
 			"region": "PIC",
@@ -277,10 +269,10 @@ https://gesform-api.anfh.fr/api/v1/anfh/centresbc?region=ALP&offset=0&limit=2&so
 		{
 			"region": "PIC",
 			"exercice": 2017,
-			"num": 1,
-			"intitule": "Accompagner le parcours professionnel des agents",
-			"derniereModif": "2016-06-03T16:14:48.800Z",
-			"id": "AVPBu2uvE9FPTnNbTrm-"
+			"num": 3,
+			"intitule": "Professionnaliser l'ensemble des acteurs de la formation",
+			"derniereModif": "2016-06-03T16:14:48.996Z",
+			"id": "AVPBvchiE9FPTnNbTrnA"
 		},
 		{
 			"region": "PIC",
@@ -293,10 +285,18 @@ https://gesform-api.anfh.fr/api/v1/anfh/centresbc?region=ALP&offset=0&limit=2&so
 		{
 			"region": "PIC",
 			"exercice": 2017,
-			"num": 3,
-			"intitule": "Professionnaliser l'ensemble des acteurs de la formation",
-			"derniereModif": "2016-06-03T16:14:48.996Z",
-			"id": "AVPBvchiE9FPTnNbTrnA"
+			"num": 5,
+			"intitule": "Améliorer la connaissance des publics et des pathologies",
+			"derniereModif": "2016-06-03T16:14:48.430Z",
+			"id": "AVPBvwb-E9FPTnNbTrnC"
+		},
+		{
+			"region": "PIC",
+			"exercice": 2017,
+			"num": 6,
+			"intitule": "Bien connaître l'environnement hospitalier et l'évolution des conditions de travail",
+			"derniereModif": "2016-06-03T16:14:48.430Z",
+			"id": "AVPBwiY4E9FPTnNbTrnE"
 		}
 	]
 }
