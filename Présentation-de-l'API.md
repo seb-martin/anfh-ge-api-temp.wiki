@@ -248,51 +248,57 @@ https://gesform-api.anfh.fr/api/v1/anfh/centresbc?region=ALP&offset=0&limit=2&so
 
 ```json
 {
-    "total": 6,
-    "items": [
-        {
-            "region": "PIC",
-            "exercice": 2017,
-            "num": 2,
-            "intitule": "bien connaitre l'environnement hospitalier et l'évolution des conditions de travail",
-            "id": "AVPBvNTBE9FPTnNbTrm_"
-        },
-        {
-            "region": "PIC",
-            "exercice": 2017,
-            "num": 5,
-            "intitule": "accompagner le parcours professionnel des agents",
-            "id": "AVPBvwb-E9FPTnNbTrnC"
-        },
-        {
-            "region": "PIC",
-            "exercice": 2017,
-            "num": 6,
-            "intitule": "prévention des Risques Psycho-Sociaux (RPS) et amélioration de la Qualité de Vie au Travail (QVT)",
-            "id": "AVPBwiY4E9FPTnNbTrnE"
-        },
-        {
-            "region": "PIC",
-            "exercice": 2017,
-            "num": 1,
-            "intitule": "améliorer la connaissance des publics et des pathologies",
-            "id": "AVPBu2uvE9FPTnNbTrm-"
-        },
-        {
-            "region": "PIC",
-            "exercice": 2017,
-            "num": 3,
-            "intitule": "mettre en oeuvre une politique GPMC",
-            "id": "AVPBvchiE9FPTnNbTrnA"
-        },
-        {
-            "region": "PIC",
-            "exercice": 2017,
-            "num": 4,
-            "intitule": "professionnaliser l'ensemble des acteurs de la formation",
-            "id": "AVPBvi0FE9FPTnNbTrnB"
-        }
-    ]
+	"total": 6,
+	"items": [
+		{
+			"region": "PIC",
+			"exercice": 2017,
+			"num": 6,
+			"intitule": "Bien connaître l'environnement hospitalier et l'évolution des conditions de travail",
+			"derniereModif": "2016-06-03T16:14:48.430Z",
+			"id": "AVPBwiY4E9FPTnNbTrnE"
+		},
+		{
+			"region": "PIC",
+			"exercice": 2017,
+			"num": 5,
+			"intitule": "Améliorer la connaissance des publics et des pathologies",
+			"derniereModif": "2016-06-03T16:14:48.430Z",
+			"id": "AVPBvwb-E9FPTnNbTrnC"
+		},
+		{
+			"region": "PIC",
+			"exercice": 2017,
+			"num": 2,
+			"intitule": "Mettre en œuvre une politique GPMC",
+			"derniereModif": "2016-06-03T16:14:48.431Z",
+			"id": "AVPBvNTBE9FPTnNbTrm_"
+		},
+		{
+			"region": "PIC",
+			"exercice": 2017,
+			"num": 1,
+			"intitule": "Accompagner le parcours professionnel des agents",
+			"derniereModif": "2016-06-03T16:14:48.800Z",
+			"id": "AVPBu2uvE9FPTnNbTrm-"
+		},
+		{
+			"region": "PIC",
+			"exercice": 2017,
+			"num": 4,
+			"intitule": "Prévention des Risques psychosociaux (RPS) et amélioration de la Qualité de vie au travail (QVT)",
+			"derniereModif": "2016-06-03T16:14:48.996Z",
+			"id": "AVPBvi0FE9FPTnNbTrnB"
+		},
+		{
+			"region": "PIC",
+			"exercice": 2017,
+			"num": 3,
+			"intitule": "Professionnaliser l'ensemble des acteurs de la formation",
+			"derniereModif": "2016-06-03T16:14:48.996Z",
+			"id": "AVPBvchiE9FPTnNbTrnA"
+		}
+	]
 }
 ```
 
