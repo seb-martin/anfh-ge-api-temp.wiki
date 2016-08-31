@@ -178,8 +178,8 @@ https://gesform-api.anfh.fr/api/v1/anfh/centresbc?region=ALP&offset=0&limit=2&so
 		},
 		{
 			"code": "LAN",
-			"denomination": "Languedoc-Rousillon",
-			"derniereModif": "2016-06-03T16:14:48.430Z"
+			"denomination": "Languedoc-Roussillon",
+			"derniereModif": "2016-08-31T09:28:59.588Z"
 		},
 		{
 			"code": "LIM",
@@ -237,8 +237,7 @@ https://gesform-api.anfh.fr/api/v1/anfh/centresbc?region=ALP&offset=0&limit=2&so
 			"derniereModif": "2016-06-03T16:14:48.354Z"
 		}
 	]
-}
-```
+}```
 
 ### Axes de formation
 
