@@ -1,6 +1,14 @@
 ## Les intitulés
 
-Saisisser tous les intitulés en minuscules, pour conserver les accents, un style permettra par la suite de les passer en capitales.
+1. La première lettre de l'intitulé doit être une majuscule.
+2. Les lettres d'un sigle (ANFH, DPC, FPTLV, GHT, ...) doivent être des majuscules.
+3. Toutes les autres lettres doivent être des minuscules.
+
+> :information_desk_person:
+>
+> - Avec un clavier français, il est difficile de saisir des caractères majuscules accentués.
+> - En informatique, il est plus facile de transformer des caractères saisis en minuscules accentués en casse haute plutôt que de transformer des caractères saisis en majuscules non accentués en casse basse.
+> - Choisir des intitulés en minuscules facilite la saisie de l'utilisateur et la stratégie de restitution.
 
 ## Les listes et énumérations
 
